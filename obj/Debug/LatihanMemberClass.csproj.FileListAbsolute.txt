@@ -1,0 +1,7 @@
+D:\Tugas Amikom\Semester 2\Pemograman\LatihanMemberClass\bin\Debug\LatihanMemberClass.exe.config
+D:\Tugas Amikom\Semester 2\Pemograman\LatihanMemberClass\bin\Debug\LatihanMemberClass.exe
+D:\Tugas Amikom\Semester 2\Pemograman\LatihanMemberClass\bin\Debug\LatihanMemberClass.pdb
+D:\Tugas Amikom\Semester 2\Pemograman\LatihanMemberClass\obj\Debug\LatihanMemberClass.csproj.AssemblyReference.cache
+D:\Tugas Amikom\Semester 2\Pemograman\LatihanMemberClass\obj\Debug\LatihanMemberClass.csproj.CoreCompileInputs.cache
+D:\Tugas Amikom\Semester 2\Pemograman\LatihanMemberClass\obj\Debug\LatihanMemberClass.exe
+D:\Tugas Amikom\Semester 2\Pemograman\LatihanMemberClass\obj\Debug\LatihanMemberClass.pdb

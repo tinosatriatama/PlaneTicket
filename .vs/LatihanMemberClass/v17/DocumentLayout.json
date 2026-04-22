@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Tugas Amikom\\Semester 2\\Pemograman\\LatihanMemberClass\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75BA9E76-02AB-466A-8342-A8F6CEAAC849}|LatihanMemberClass.csproj|d:\\tugas amikom\\semester 2\\pemograman\\latihanmemberclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75BA9E76-02AB-466A-8342-A8F6CEAAC849}|LatihanMemberClass.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75BA9E76-02AB-466A-8342-A8F6CEAAC849}|LatihanMemberClass.csproj|d:\\tugas amikom\\semester 2\\pemograman\\latihanmemberclass\\planeticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75BA9E76-02AB-466A-8342-A8F6CEAAC849}|LatihanMemberClass.csproj|solutionrelative:planeticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlaneTicket.cs",
+              "DocumentMoniker": "D:\\Tugas Amikom\\Semester 2\\Pemograman\\LatihanMemberClass\\PlaneTicket.cs",
+              "RelativeDocumentMoniker": "PlaneTicket.cs",
+              "ToolTip": "D:\\Tugas Amikom\\Semester 2\\Pemograman\\LatihanMemberClass\\PlaneTicket.cs",
+              "RelativeToolTip": "PlaneTicket.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:29:44.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Tugas Amikom\\Semester 2\\Pemograman\\LatihanMemberClass\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Tugas Amikom\\Semester 2\\Pemograman\\LatihanMemberClass\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T15:27:57.624Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
